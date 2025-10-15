@@ -1,0 +1,83 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Swift Package Manager
+/.build
+/Packages
+Package.resolved
+.swiftpm/
+.build/
+*.xcodeproj
+
+# Xcode
+xcuserdata/
+DerivedData/
+*.moved-aside
+*.xcuserstate
+*.xcscmblueprint
+*.xccheckout
+project.xcworkspace/
+xcshareddata/IDEWorkspaceChecks.plist
+
+# Swift and Xcode artifacts
+*.hmap
+*.ipa
+*.dSYM.zip
+*.dSYM
+timeline.xctimeline
+playground.xcworkspace
+
+# Swift Playground
+playground.xcworkspace/
+
+# Test results
+*.test
+.test/
+*.gcno
+*.gcda
+xcov/
+*.profraw
+*.profdata
+
+# Code coverage
+*.lcov
+.coverage/
+coverage/
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+*.swp
+*.swo
+*~
+.#*
+\#*#
+
+# IDEs
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Environment
+.env
+.env.local
+.netrc
+
+# Documentation build artifacts
+docs/.build/
+.jazzy/
+
+# CI/CD
+.fastlane/report.xml
+.fastlane/Preview.html
+.fastlane/screenshots
+.fastlane/test_output
+
+# Other
+*.orig
